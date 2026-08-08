@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Boda | Invitación Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="musica-boda" src="A Thousand Years.mp3" loop></audio>
+
+<div class="music-container">
+  <div id="tooltip-musica" class="music-tooltip">¡Reprodúceme!</div>
+  
+  <button id="btn-musica" class="music-floater" aria-label="Reproducir música">
+    <svg id="icon-play" viewBox="0 0 24 24" width="24" height="24">
+      <path fill="currentColor" d="M8 5v14l11-7z"/>
+    </svg>
+    <svg id="icon-pause" viewBox="0 0 24 24" width="24" height="24" style="display: none;">
+      <path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+    </svg>
+  </button>
+</div>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="">
+            <div class="flower flower1"></div>
+            <div class="flower flower2"></div>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="banner__initial">
+            <div class="banner__initial--img">
+          <div class="Bimg"></div>
+          <div class="Bimg"></div>
+          <div class="Bimg"></div>
+            <!-- <div class="bannner__initial--img--text">
+                <span>Mario</span>
+                <span>y</span>
+                <span>Damaris</span>
+            </div> -->
+              <div class="flower flower1"></div>
+            <div class="flower flower2"></div>
+            <div class="date">
+                <p class="texto">27 . 09 . 26</p>
+                <img src="img/10578806.png" alt="">
+            </div>
+            </div>
+            <div class="banner__initial--txt">
+                <p class="texto">"Así que ya no son dos, sino una sola carne. Por lo tanto, lo que Dios ha unido, que no lo separe ningún hombre." <br> (Mateo 19:6)</p>
+                <div class="countdown-container">
+                    <h1 class="max-titulo">Falta poco para el gran día:</h1>
+                  <div id="countdown">
+            <div class="time-block">
+                <span id="days">00</span>
+                <p>Días</p>
+            </div>
+            <div class="time-block">
+                <span id="hours">00</span>
+                <p>Horas</p>
+            </div>
+            <div class="time-block">
+                <span id="minutes">00</span>
+                <p>Minutos</p>
+            </div>
+            <div class="time-block">
+                <span id="seconds">00</span>
+                <p>Segundos</p>
+            </div>
+        </div>
+              </div>
+             <div class="button__confirmation">
+                <a href="#donation">Confirmar asistencia</a>
+             </div>
+             <div class="parents">
+                <div class="sheet flowers1"></div>
+                <div class="sheet flowers2"></div>
+                <div class="sheet flowers3"></div>
+                <div class="sheet flowers4"></div>
+                <div class="parents--item">
+                    <h2 class="titulo">Padres del Novio</h2>
+                    <p class="texto">mario álvarez gómez</p>
+                    <p class="texto">karla alicia martínez padilla</p>
+                </div>
+                <div class="parents--item">
+                    <h2 class="titulo">Padres de la Novia</h2>
+                    <p class="texto">francisco ramón agonizante contreras</p>
+                    <p class="texto">adita vázquez puc</p>
+                </div>
+             </div>
+            </div>
+        </section>
+
+        <section class="winner__info">
+            <div class="winner__info--container">
+                <div class="winner__info-item winner__img">
+                </div>
+                 <div class="winner__info-item winner__txt">
+                    <h2 class="titulo">"Acompañanos en esta ocación tan especial"</h2>
+                    <p class="texto"><cite>"Jehová Dios, le dio al ser humano la capacidad de amar y ser amado para siempre. Y le damos gracias porque al encontrarnos como amigos nos concedió formar nuestra propia familia. <br> Como un regalo de parte de Él, hoy unimos nuestras vidas para un futuro eterno"</cite></p>
+                    <div class="winner__card--container">
+                        <div class="card-item">
+                            <i class="fa-solid fa-hotel"></i>
+                            <h3 class="sub-titulo">Discurso de bodas <br> 2:00 p.m</h3>
+                            <p class="texto">Salón del Reino de los Testigos de Jehová, Monterrey 201 Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX</p>
+                            <a href="https://www.google.com/maps?gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIGCAUQIRgV0gEIODI0M2owajSoAgCwAgA&um=1&ie=UTF-8&fb=1&gl=mx&sa=X&geocode=Kb2m5T-p_9GFMVC5HGt8TmCL&daddr=Monterrey+201,+Roma+Nte.,+Cuauht%C3%A9moc,+06700+Ciudad+de+M%C3%A9xico,+CDMX" target="_blank"><i class="fa-solid fa-location-dot"></i>Ver ubicación</a>
+                        </div>
+                       
+                    </div>
+                </div>  
+            </div>
+        </section>
+
+  
+        <section class="dress-code">
+  <div class="dress-code__container">
+    
+    <h2 class="dress-code__title">Código de Vestimenta</h2>
+    <p class="dress-code__subtitle">Formal</p>
+    
+    <p class="dress-code__intro">
+      Queremos que luzcas espectacular en nuestro día. Además que sabemos que todos gustarán destacar su vestimenta por ser "modesta y de buen juicio" (1Timoteo 2:9). Por ello, te compartimos los detalles para mantener la armonía del evento:
+    </p>
+
+    <div class="dress-code__rules">
+      
+      <div class="dress-code__card dress-code__card--bride">
+        <div class="dress-code__swatch dress-code__swatch--white" style="background-color: #fff;"></div>
+        <div class="dress-code__info">
+          <h3>Color Blanco</h3>
+          <p>Se encuentra estrictamente <strong>reservado para la novia</strong>.</p>
+        </div>
+      </div>
+
+      <div class="dress-code__card dress-code__card--bridesmaids">
+        <div class="dress-code__swatches">
+          <div class="dress-code__swatch dress-code__swatch--pink" style="background-color: #f3c1c6;"></div>
+          <div class="dress-code__swatch dress-code__swatch--wine" style="background-color: #86100e;"></div>
+        </div>
+        <div class="dress-code__info">
+          <h3>Rosas y Vinos</h3>
+          <p>Paleta de colores <strong>reservada para las damas de honor</strong>.</p>
+        </div>
+      </div>
+
+        <div class="dress-code__card dress-code__card--bridesmaids">
+        <div class="dress-code__swatches">
+          <div class="dress-code__swatch dress-code__swatch--pink" style="background-color: #a9806d;"></div>
+          <div class="dress-code__swatch dress-code__swatch--wine" style="background-color: #86100e;"></div>
+        </div>
+        <div class="dress-code__info">
+          <h3>Café arenoso y Vino</h3>
+          <p>Paleta de colores <strong>del traje del novio</strong>.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="dress-code__footer">Gracias por ayudarnos a brillar</p>
+    
+  </div>
+        </section>
+
+        <section class="donation">
+            <h2 class="titulo">¿Deseas hacernos un regalo?</h2>
+           <div class="donation__container">
+            <div class="donation-item">
+               <div class="mark-photo">
+                <div class="item-photo">
+                     <img src="img/image_3.jpeg" alt="">
+                </div>
+               </div>
+            </div>
+            <div class="donation-item">
+                <blockquote>
+                    <p class="texto"><cite>"¡Gracias por acompañarnos en el inicio de esta aventura! Su presencia y cariño son el regalo más grande que podemos recibir.
+Para quienes deseen obsequiarnos algo y les sea más cómodo hacerlo así, habilitamos esta opción. De igual forma, Nosotros amamos los detalles en especie y los recibiremos con muchísima ilusión el día de la boda. Sepan que su compañía ya llena nuestro corazón por completo."</cite></p>
+                <!-- ventana modal de más información -->
+                <button class="btn-3d-container">
+                <span class="btn-3d-content modalWindow" id="openModal">
+                      Obsequio con cariño
+                </span>
+                </button>
+          <dialog id="miModal">
+              <h2 class="titulo">¿Deseas hacer un regalo?</h2>
+              <p class="texto">
+                Esta es una opción para la comodidad de los que desean hacer un pequeño detalle. Agradecemos mucho la generosidad y bondad de aquellos que ponen "su granito de arena" para ayudarnos en esta nueva faceta
+                <br> <br>
+                <strong>Num. Cuenta BBVA:</strong> 151 687 8643 <br><br>
+                <strong>Cuenta CLABE:</strong> 012 180 01516878643 1 <br><br>
+                <i>Concepto: A nombre de Mario Alberto Álvarez Martínez y Damaris Agonizante Vazquez</i>
+              </p>
+               <button class="btn-cerrar texto" id="closeModal">Cerrar</button>
+           </dialog>
+                </blockquote>
+            </div>
+           </div>
+        </section>
+
+        <section class="invitation"  id="donation">
+            <h2 class="titulo">¡Nos encantaría contar con tu asistencia!</h2>
+              <div class="rsvp-container">
+  <h2>Confirmar Asistencia</h2>
+  
+  <!-- Paso 1: Buscador -->
+  <div id="paso-busqueda">
+    <p>INGRESA EL CÓDIGO DE TU INVITACIÓN:</p>
+    <div class="search-box">
+      <input type="text" id="input-busqueda" placeholder="Ej: 1234...">
+      <button id="btn-buscar">Buscar</button>
+    </div>
+    <div id="resultados-busqueda"></div>
+  </div>
+
+  <!-- Paso 2: Formulario de Confirmación (Oculto al inicio) -->
+  <div id="paso-confirmacion" style="display: none;">
+    <h3 id="txt-familia"></h3>
+    <p id="txt-invitado-principal"></p>
+    
+    <form id="form-rsvp">
+      <input type="hidden" id="input-fila">
+      
+      <label>¿Podrás asistir?</label>
+      <div class="radio-group">
+        <label><input type="radio" name="asistira" value="Si" checked> ¡Allí estaré!</label>
+        <label><input type="radio" name="asistira" value="No"> Lamentablemente no</label>
+      </div>
+
+      <div id="seccion-pases">
+        <label for="select-pases">Confirmar cantidad de asistentes:</label>
+        <select id="select-pases">
+          <!-- Se llena dinámicamente -->
+        </select>
+      </div>
+
+      <button type="submit" id="btn-enviar">Confirmar mi lugar</button>
+    </form>
+  </div>
+  
+  <div id="mensaje-final" style="display:none;"></div>
+</div>
+        </section>
+    </main>
+        <script src="script.js"></script>   
+        <script src="check.js"></script>
+        <script src="modal.js"></script>
+        <script src="music.js"></script>
+        <script src="wh.js"></script>
+</body>
+</html>
